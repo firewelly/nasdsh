@@ -3,8 +3,8 @@
 #   docker build -f core/Dockerfile -t nasdsh:<ver> core
 ARG APT_MIRROR=mirrors.ustc.edu.cn
 ARG NPM_REGISTRY=https://registry.npmmirror.com
-ARG DSH_VERSION=0.2.1-rc.5
-ARG DSH_TUI_VERSION=0.18.0
+ARG DSH_VERSION=0.2.2-rc.5
+ARG DSH_TUI_VERSION=0.20.2
 
 FROM node:24-bookworm-slim
 
