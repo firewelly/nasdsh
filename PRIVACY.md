@@ -1,6 +1,6 @@
 # NasDSH 隐私政策 / NasDSH Privacy Policy
 
-版本 v1.1 · 生效日期 2026-11-06 · 适用于 NasDSH 工作台 (`com.firewell.nasdsh`)
+版本 v1.1 · 生效日期 2026-11-06 · 适用于 NasDSH 工作台 (`com.personal.firewell.nasdsh`)
 
 本政策同时提供中文与英文版本；如有歧义，以中文版本为准。
 This policy is provided in Chinese and English. In case of discrepancy, the Chinese version prevails.
@@ -10,7 +10,7 @@ This policy is provided in Chinese and English. In case of discrepancy, the Chin
 ## 一、运营者基本情况
 
 - **应用名称**：NasDSH 工作台（内置 DeepSeek Harness）
-- **应用标识**：`com.firewell.nasdsh`
+- **应用标识**：`com.personal.firewell.nasdsh`
 - **运营者**：袁梦龙（个人开发者，无公司主体、无注册经营场所）
 - **个人信息保护负责人**：袁梦龙
 - **联系方式**：menglong_yuan@126.com ／ <https://github.com/firewelly/nasdsh/issues>
@@ -99,7 +99,7 @@ This policy is provided in Chinese and English. In case of discrepancy, the Chin
 ## 1. Who operates this app
 
 - **App**: NasDSH Workbench (bundles DeepSeek Harness)
-- **App ID**: `com.firewell.nasdsh`
+- **App ID**: `com.personal.firewell.nasdsh`
 - **Operator**: Menglong Yuan (袁梦龙), individual developer — no company, no
   registered business premises
 - **Privacy contact**: Menglong Yuan, menglong_yuan@126.com

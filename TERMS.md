@@ -1,6 +1,6 @@
 # NasDSH 用户协议（服务条款）/ NasDSH Terms of Service
 
-版本 v1.0 · 生效日期 2026-11-06 · 适用于 NasDSH 工作台 (`com.firewell.nasdsh`)
+版本 v1.0 · 生效日期 2026-11-06 · 适用于 NasDSH 工作台 (`com.personal.firewell.nasdsh`)
 
 本协议同时提供中文与英文版本；如有歧义，以中文版本为准。
 This agreement is provided in Chinese and English. In case of discrepancy, the Chinese version prevails.

@@ -136,7 +136,7 @@ NASDSH_PASS='你的SSH密码' NASDSH_HOST=<NAS别名或IP> bash upload.sh
 # 2) NAS（ssh <用户名>@<NAS_IP>）：构建 + 打包
 cd ~/nasdsh-src/src
 bash build.sh 1          # build 号递增，不改版本时必须 +1
-# 产物：src/build_dir/pkgs/upk/amd64_nasync_com.firewell.nasdsh_0.1.0.0001.upk
+# 产物：src/build_dir/pkgs/upk/amd64_nasync_com.personal.firewell.nasdsh_0.1.0.0001.upk
 ```
 
 首次构建会从 npm 镜像安装 dsh / dsh-TUI（镜像内已安装，构建期也需要网络）。

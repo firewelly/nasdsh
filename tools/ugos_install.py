@@ -29,7 +29,7 @@ import urllib.request
 
 BASE = "http://127.0.0.1:9999/ugreen/v1"
 CHUNK = 8 * 1024 * 1024
-APP_ID = "com.firewell.nasdsh"
+APP_ID = "com.personal.firewell.nasdsh"
 
 
 def req(path, data=None, headers=None, token="", timeout=300, method="POST"):

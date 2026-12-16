@@ -146,7 +146,7 @@ NASDSH_PASS='your-ssh-password' NASDSH_HOST=<nas-alias-or-ip> bash upload.sh
 # 2) NAS (ssh <user>@<nas-ip>): build + pack
 cd ~/nasdsh-src/src
 bash build.sh 1          # build number must increment if the version is unchanged
-# artifact: src/build_dir/pkgs/upk/amd64_nasync_com.firewell.nasdsh_0.1.0.0001.upk
+# artifact: src/build_dir/pkgs/upk/amd64_nasync_com.personal.firewell.nasdsh_0.1.0.0001.upk
 ```
 
 The first build installs dsh / dsh-TUI from an npm mirror (the image ships
